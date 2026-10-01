@@ -1,0 +1,35 @@
+{
+  "baseUrl": "https://arjitnigam.github.io/myDreams/",
+  "urls": {
+    "home": "https://arjitnigam.github.io/myDreams/",
+    "diary": "https://arjitnigam.github.io/myDreams/dreams-diary.html",
+    "summary": "https://arjitnigam.github.io/myDreams/dreams-total.html",
+    "invalid": "https://arjitnigam.github.io/myDreams/nonexistent.html"
+  },
+  "expectedDiaryRows": [
+    { "dreamName": "Flying over mountains", "daysAgo": "1 day ago", "dreamType": "Good" },
+    { "dreamName": "Lost in maze", "daysAgo": "2 days ago", "dreamType": "Bad" },
+    { "dreamName": "Flying over mountains", "daysAgo": "3 days ago", "dreamType": "Good" },
+    { "dreamName": "Winning lottery", "daysAgo": "4 days ago", "dreamType": "Good" },
+    { "dreamName": "Being late to exam", "daysAgo": "5 days ago", "dreamType": "Bad" },
+    { "dreamName": "Lost in maze", "daysAgo": "6 days ago", "dreamType": "Bad" },
+    { "dreamName": "Swimming with dolphins", "daysAgo": "7 days ago", "dreamType": "Good" },
+    { "dreamName": "Flying over mountains", "daysAgo": "8 days ago", "dreamType": "Good" },
+    { "dreamName": "Time travel adventure", "daysAgo": "9 days ago", "dreamType": "Good" },
+    { "dreamName": "Monster chase", "daysAgo": "10 days ago", "dreamType": "Bad" }
+  ],
+  "summary": {
+    "goodDreams": "6",
+    "badDreams": "4",
+    "totalDreams": "10",
+    "dreamsThisWeek": "7",
+    "recurringDreams": "2"
+  },
+  "recurring": {
+    "flyingOverMountains": 3,
+    "lostInMaze": 2,
+    "uniqueRecurringCount": 2
+  },
+  "allowedDreamTypes": ["Good", "Bad"],
+  "daysAgoPattern": "^\\d+ days? ago$"
+}
