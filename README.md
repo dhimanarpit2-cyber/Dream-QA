@@ -210,21 +210,5 @@ test_data["summary"]["totalDreams"]
 
 This is easier for a non-developer to update.
 
-## Original project → Python project
-
-| TypeScript | Python |
-|---|---|
-| `pages/home-page.ts` | `pages/home_page.py` |
-| `pages/base-page.ts` | `pages/base_page.py` |
-| `pages/dreams-diary-page.ts` | `pages/dreams_diary_page.py` |
-| `pages/dreams-summary-page.ts` | `pages/dreams_summary_page.py` |
-| `tests/test_home.spec.ts` | `tests/test_home.py` |
-| `tests/test_dreams_diary.spec.ts` | `tests/test_dreams_diary.py` |
-| `tests/test_dreams_summary.spec.ts` | `tests/test_dreams_summary.py` |
-| `tests/test_cross_page.spec.ts` | `tests/test_cross_page.py` |
-| `utils/generate-excel-report.ts` | `utils/generate_excel_report.py` |
-| `package.json` | `requirements.txt` + `pytest.ini` |
-| Playwright Test | pytest + pytest-playwright |
-| TypeScript POM | Python POM |
 
 **Goal:** a QA tester should be able to open a test file, read it almost like English, and understand what is being tested without needing to be a Python developer.
