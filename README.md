@@ -1,7 +1,6 @@
 # Dream-QA — Python + Playwright POM
 
-This is the **Python version of the original TypeScript Dream-QA project**.
-The test coverage and test-plan IDs are kept the same, but the automation is now written in **Python**, using **Playwright + pytest + Page Object Model (POM)**.
+The test coverage and test-plan IDs are kept the same, but the automation is written in **Python**, using **Playwright + pytest + Page Object Model (POM)**.
 
 ## Why this version is easier to understand
 
