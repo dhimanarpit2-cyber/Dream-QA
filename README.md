@@ -10,7 +10,6 @@ The code is deliberately written for a tester who is learning Python:
 - Test steps are kept inside `tests/`.
 - Expected data is kept in `data/dream_data.json`.
 - The test plan remains the source of truth in `docs/`.
-- There are no TypeScript concepts such as interfaces, generics, npm scripts, or async/await syntax.
 - Method names use simple English-style names such as `goto()`, `get_dream_rows()`, and `get_all_metrics()`.
 
 ## Project structure
